@@ -1,0 +1,24 @@
+{
+    "core":[],
+    "exchange":[
+        ["-e=ascendex", "-p=42010"],
+        ["-e=binance", "-p=42011"],
+        ["-e=bitfinex", "-p=42012"],
+        ["-e=bitget", "-p=42013"],
+        ["-e=bitrue", "-p=42014"],
+        ["-e=gate", "-p=42016"],
+        ["-e=hitbtc", "-p=42017"],
+        ["-e=huobi", "-p=42018"],
+        ["-e=kraken", "-p=42019"],
+        ["-e=kucoin", "-p=42020"],
+        ["-e=mxc", "-p=42021"],
+        ["-e=okex", "-p=42022"],
+        ["-e=poloniex", "-p=42023"],
+        ["-e=coinbase", "-p=42024"],
+        ["-e=bybit", "-p=42025"],
+        ["-e=probit", "-p=42026"],
+        ["-e=crypto", "-p=42027"],
+        ["-e=cexio", "-p=42028"],
+        ["-e=etherscan", "-p=42029"]
+    ]
+}

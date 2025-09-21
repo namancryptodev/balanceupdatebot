@@ -1,0 +1,5 @@
+pyzmq==25.1.2
+google-cloud-firestore
+google-cloud-logging
+google-api-python-client
+google-auth
